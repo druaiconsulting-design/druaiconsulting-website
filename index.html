@@ -167,6 +167,9 @@
 
   /* ── About ──────────────────────────────────────────────────────────────── */
   #about { padding: 6rem 2rem; max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+  .about-certs { display: inline-block; text-align: left; }
+  .about-cert { display: flex; gap: 0.6rem; margin-top: 0.35rem; }
+  .about-cert span:first-child { color: var(--gold); }
   .about-img img { width: 100%; max-width: 440px; border-radius: 12px; border: 1px solid var(--gold-border); display: block; }
   .five-cs-label { font-family: 'Montserrat', sans-serif; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--navy-text-muted); margin-bottom: 0.75rem; }
   .five-cs-pills { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.25rem; }
@@ -377,11 +380,20 @@
     </div>
     <div class="about-content reveal reveal-d1">
       <span class="eyebrow">About Us</span>
-      <h2 class="sec-title">Your AI Authority and<br>Trusted Strategist</h2>
+      <h2 class="sec-title">Your Trusted Strategist<br>and AI Authority</h2>
       <div class="divider"></div>
-      <p class="sec-sub"><strong style="color:var(--navy);">DeAnna R. Upshaw</strong> is a Leadership Development Strategist, AI Consultant, Certified International Corporate Facilitator, and Certified DISC Consultant who helps organizations empower leaders to execute the vision and achieve measurable results.</p>
-      <p class="sec-sub" style="margin-top:1rem;">With more than 10 years in leadership development and over 25 years in information technology, she bridges the gap between human leadership and artificial intelligence — so leaders don't just adapt to the future, <strong style="color:var(--navy);">they shape it.</strong></p>
-      <p class="sec-sub" style="margin-top:1rem;">At the core of her work is a powerful philosophy built on the <strong style="color:var(--navy);">Five C's</strong> — these are not just concepts, they are the operating system behind every high-performing team and every sustainable transformation. DeAnna integrates these principles into AI-enabled strategies that strengthen leaders, unify teams, and elevate organizational performance from the inside out.</p>
+      <div class="sec-sub"><strong style="color:var(--navy);">DeAnna R. Upshaw</strong> is a Leadership Strategist, AI Authority,
+        <div style="margin-top:0.75rem;">Certifications include:</div>
+        <div class="about-certs">
+          <div class="about-cert"><span>•</span><span>International Corporate Facilitator</span></div>
+          <div class="about-cert"><span>•</span><span>DISC Consultant</span></div>
+          <div class="about-cert"><span>•</span><span>International Speaker and Trainer</span></div>
+          <div class="about-cert"><span>•</span><span>AI Agents Builder: Design · Deploy · Scale, CPD Accredited</span></div>
+        </div>
+        <div style="margin-top:0.75rem;">who helps organizations empower leaders to execute the vision and achieve measurable results.</div>
+      </div>
+      <p class="sec-sub" style="margin-top:1rem;">With more than 10 years in leadership development and over 25 years in information technology, she bridges the gap between human leadership and artificial intelligence, so leaders don't just adapt to the future, <strong style="color:var(--navy);">they shape it.</strong></p>
+      <p class="sec-sub" style="margin-top:1rem;">At the core of her work is a powerful philosophy built on the <strong style="color:var(--navy);">Five C's</strong>. These are not just concepts, they are the operating system behind every high-performing team and every sustainable transformation. DeAnna integrates these principles into AI-enabled strategies that strengthen leaders, unify teams, and elevate organizational performance from the inside out.</p>
       <div style="margin-top:1.25rem;">
         <p class="five-cs-label">The Five C's at the Core of Her Work</p>
         <div class="five-cs-pills">
